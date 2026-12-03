@@ -192,9 +192,6 @@ body{
   font-family: Arial;
   margin-right: 30px;
 }
-.pp1:hover{
-  color: darkgreen;
-}
 .pp1:active{
   background-color: green;
 }
