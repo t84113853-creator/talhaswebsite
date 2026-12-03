@@ -144,11 +144,11 @@ body{
 }
 .divi1{
   position: fixed;
-  top: 0;
+  top: 0px;
   margin-left: 400px;
 }
 .divi1 {
-  font-size: 200px;
+  font-size: 10rem;
   font-weight: bold;
   background: linear-gradient(90deg, #977c0f, #ffe100, #977c0f);
   background-size: 200% auto;
