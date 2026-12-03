@@ -80,9 +80,6 @@ body{
   cursor: pointer;
   transition: opacity 15s;
 }
-.b2:hover{
-  color: darkgreen;
-}
 .b2:active{
   background-color: green;
 }
