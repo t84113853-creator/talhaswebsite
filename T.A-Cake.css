@@ -148,7 +148,8 @@ body{
   margin-left: 400px;
 }
 .divi1 {
-  font-size: 5rem;
+  matgin-top: 100px;
+  font-size: 10rem;
   font-weight: bold;
   background: linear-gradient(90deg, #977c0f, #ffe100, #977c0f);
   background-size: 200% auto;
